@@ -13,7 +13,7 @@
 
 <h2 align="center"> About Me</h2>
 
-🔹 **Full-Stack Web Developer Intern** @ [Guidekul](https://guidekul.com)  
+🔹 **Ex Intern** @ [Guidekul](https://guidekul.com)  
 🔹 **CSE '29 Student** @ NIT Bhopal (MANIT)  
 🔹 **Open Source Contributor** @ GSSoC '26  
 🔹 Specialized in modern TypeScript, Next.js, backend systems, and performance optimization  
