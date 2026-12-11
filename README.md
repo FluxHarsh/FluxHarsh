@@ -1,42 +1,36 @@
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00F0FF&size=28&center=true&vCenter=true&width=650&lines=Hey+there%2C+I'm+Harsh+Jagtap+👋;Full+Stack+Web+Developer+%7C+MERN;Backend+%26+DevOps;AI+Engineer" />
-</p>
+# Harsh Jagtap
 
----
+*building things that make sense.*
 
-## Hi 👋, I'm Harsh
+CSE undergrad @ MANIT Bhopal · Full-stack developer · Open source
 
 ![Profile Views](https://komarev.com/ghpvc/?username=FluxHarsh&label=Profile%20Views&color=0e75b6)
 
----
-
-<h2 align="center"> About Me</h2>
-
-🔹 **Ex Intern** @ [Guidekul](https://guidekul.com)  
-🔹 **CSE '29 Student** @ NIT Bhopal (MANIT)  
-🔹 **Open Source Contributor** @ GSSoC '26  
-🔹 Specialized in modern TypeScript, Next.js, backend systems, and performance optimization  
+Currently exploring **Applied AI, LLMs, Agentic AI, AI Agents & LLM evals.**
 
 ---
 
-<h2 align="center"> Tech Stack</h2>
+### a little about me
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26" />
-  <img src="https://img.shields.io/badge/CSS-0D1117?style=for-the-badge&logo=css3&logoColor=1572B6" />
-  <img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-  <img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=3178C6" />
-  <img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=node.js&logoColor=339933" />
-  <img src="https://img.shields.io/badge/Express.js-0D1117?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-0D1117?style=for-the-badge&logo=mongodb&logoColor=47A248" />
-  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" />
-</p>
+- CS student, curious about how things work under the hood.
+- Previously interned at [Guidekul](https://guidekul.com).
+- Open-source contributor · GSSoC '26.
+
+### tech
+
+`TypeScript` `JavaScript` `React` `Next.js` `Node.js` `Express` `MongoDB` `PostgreSQL` `Python`
+
+### currently
+
+- Exploring AI engineering and LLM applications.
+- Getting deeper into DSA and system design.
+- Building projects and contributing to open source.
+
+### elsewhere
+
+[LinkedIn](https://www.linkedin.com/in/harshjagtap1/) · [GitHub](https://github.com/FluxHarsh) · [Email](mailto:harshjagtap843@gmail.com)
 
 ---
 
-## 📬 Connect With Me
-- 💼 **LinkedIn:** [://linkedin.com](https://www.linkedin.com/in/harshjagtap1)
-- 📧 **Email:** [harshjagtap843@gmail.com](mailto:harshjagtap843@gmail.com)
+<sub>wtf.</sub>
