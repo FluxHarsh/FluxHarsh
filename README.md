@@ -1,7 +1,7 @@
 
 # Harsh Jagtap
 
-*01001000 01100001 01110010 01110011 01101000*
+*i write things that machines understand.*
 
 CSE undergrad @ MANIT Bhopal · Full-stack developer · Open source
 
