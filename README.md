@@ -5,7 +5,9 @@
 
 CSE undergrad @ MANIT Bhopal · Full-stack developer · Open source
 
+
 ![Profile Views](https://komarev.com/ghpvc/?username=FluxHarsh&label=Profile%20Views&color=0e75b6)
+
 
 Currently exploring **Applied AI, LLMs, Agentic AI, AI Agents & LLM evals.**
 
