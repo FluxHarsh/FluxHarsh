@@ -36,3 +36,6 @@ Currently exploring **Applied AI, LLMs, Agentic AI, AI Agents & LLM evals.**
 ---
 
 <sub>wtf.</sub>
+
+
+
