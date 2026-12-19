@@ -1,7 +1,7 @@
 
-# Harsh Jagtap
+# Sup! I'm Harsh Jagtap
 
-*i write things that machines understand.*
+*I write something for machines and they understand!*
 
 CSE undergrad @ MANIT Bhopal · Full-stack developer · Open source
 
